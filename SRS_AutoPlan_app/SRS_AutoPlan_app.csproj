@@ -69,6 +69,9 @@
     <Reference Include="GalaSoft.MvvmLight.Platform, Version=5.4.1.0, Culture=neutral, PublicKeyToken=5f873c45e98af8a1, processorArchitecture=MSIL">
       <HintPath>..\packages\MvvmLightLibs.5.4.1.1\lib\net45\GalaSoft.MvvmLight.Platform.dll</HintPath>
     </Reference>
+    <Reference Include="OutcomesStatsLibrary">
+      <HintPath>..\dependency_dlls\OutcomesStatsLibrary.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Configuration.ConfigurationManager, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
@@ -181,10 +184,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\StatsDVH_JY\AnalyticsLibrary\OutcomesStatsLibrary\AnalyticsLibrary.csproj">
-      <Project>{29341049-f8c4-4ef3-b36d-6bd29c4743a4}</Project>
-      <Name>AnalyticsLibrary</Name>
-    </ProjectReference>
     <ProjectReference Include="..\AP_lib\AP_lib.csproj">
       <Project>{a844626c-9edc-4654-bdd4-27284f4cd537}</Project>
       <Name>AP_lib</Name>

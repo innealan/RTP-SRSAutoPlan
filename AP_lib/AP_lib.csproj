@@ -51,6 +51,9 @@
     <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="OutcomesStatsLibrary">
+      <HintPath>..\dependency_dlls\OutcomesStatsLibrary.dll</HintPath>
+    </Reference>
     <Reference Include="PresentationCore" />
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -77,12 +80,6 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="TG263_names.cs" />
     <Compile Include="Vector_Operations.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\..\StatsDVH_JY\AnalyticsLibrary\OutcomesStatsLibrary\AnalyticsLibrary.csproj">
-      <Project>{29341049-f8c4-4ef3-b36d-6bd29c4743a4}</Project>
-      <Name>AnalyticsLibrary</Name>
-    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
