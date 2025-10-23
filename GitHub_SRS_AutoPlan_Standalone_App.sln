@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SRS_AutoPlan_app", "SRS_Aut
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AP_lib", "AP_lib\AP_lib.csproj", "{A844626C-9EDC-4654-BDD4-27284F4CD537}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScriptLauncher", "ScriptLauncher\ScriptLauncher.csproj", "{E6602133-C0CA-4347-A433-B33C7803382C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -31,6 +33,12 @@ Global
 		{A844626C-9EDC-4654-BDD4-27284F4CD537}.Release|Any CPU.Build.0 = Release|Any CPU
 		{A844626C-9EDC-4654-BDD4-27284F4CD537}.Release|x64.ActiveCfg = Release|x64
 		{A844626C-9EDC-4654-BDD4-27284F4CD537}.Release|x64.Build.0 = Release|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Debug|x64.ActiveCfg = Debug|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Debug|x64.Build.0 = Debug|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Release|Any CPU.ActiveCfg = Release|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Release|x64.ActiveCfg = Release|x64
+		{E6602133-C0CA-4347-A433-B33C7803382C}.Release|x64.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
