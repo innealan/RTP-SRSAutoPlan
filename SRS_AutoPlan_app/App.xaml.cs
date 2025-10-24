@@ -33,7 +33,7 @@ namespace SRS_AutoPlan_app
         string version = Assembly.GetExecutingAssembly().GetName().Version.ToString();
         string appName = Assembly.GetExecutingAssembly().GetName().Name.Split(new string[] { "_v" }, StringSplitOptions.None).First() + " v" + Assembly.GetExecutingAssembly().GetName().Version.ToString();
 
-        string logFileName = @"\\uhrofilespr1\EclipseScripts\Aria15\Data\SRSAutoPlan\log_" +
+        string logFileName = @".\log_" +
             Environment.UserName.Replace(@"\", "_").Replace(@"/", "_").Replace(":", "_") +
             DateTime.Now.ToString("_yyyy_MM") + ".txt";
 
